@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Aura Extension",
+  "version": "1.0",
+  "permissions": ["tabs", "storage"],
+  "host_permissions": [
+    "https://www.amazon.in/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.amazon.in/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura - Sustainability Insights</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="aura-panel">
+    <!-- Header -->
+    <div class="aura-header">
+      <div class="aura-title">
+        <div class="dot"></div>
+        Aura - Sustainability Insights
+      </div>
+      <button class="close-btn" id="closeBtn">×</button>
+    </div>
+
+    <!-- Body -->
+    <div class="aura-body">
+      <!-- Sustainability Score Circle -->
+      <div class="score" id="scoreCircle" style="--percent: 85">
+        <div class="inner">
+          <div class="value" id="scoreValue">85</div>
+          <div class="sub">/100</div>
+          <div class="sub">Sustainability Score</div>
+        </div>
+      </div>
+
+      <!-- Metrics -->
+      <div class="metrics">
+        <div class="metric" id="ecoMaterials">
+          <div class="left">
+            <div class="icon-box icon-checked">✓</div>
+            <span>Eco-Materials</span>
+          </div>
+          <div class="status">
+            <span class="tick">✓</span>
+          </div>
+        </div>
+
+        <div class="metric" id="ethicalSourcing">
+          <div class="left">
+            <div class="icon-box icon-yellow">⚖</div>
+            <span>Ethical Sourcing</span>
+          </div>
+          <div class="status">
+            <span class="tick">✓</span>
+          </div>
+        </div>
+
+        <div class="metric" id="recyclablePackaging">
+          <div class="left">
+            <div class="icon-box icon-checked">♻</div>
+            <span>Recyclable Packaging</span>
+          </div>
+          <div class="status">
+            <span class="tick">✓</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why this score -->
+      <div class="why-box" id="whyScore">
+        <div class="why-left">
+          <div class="qicon">?</div>
+          <div class="text">
+            <div class="title">Why this score?</div>
+            <div class="sub">Breakdown of sustainability factors</div>
+          </div>
+        </div>
+        <div class="why-arrow">→</div>
+      </div>
+
+      <!-- Green Alternatives -->
+      <div class="alternatives">
+        <div class="alt-head">
+          <span>
+            <div class="dot" style="display: inline-block; margin-right: 6px;"></div>
+            Green Alternatives
+          </span>
+          <span id="altCount">2 options</span>
+        </div>
+        <div class="alt-grid" id="alternativesGrid">
+          <!-- Dynamic alternatives will be loaded here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="aura-footer">
+      <div class="actions">
+        <button class="action-btn" id="shareBtn">Share</button>
+        <button class="action-btn" id="reportBtn">Report</button>
+        <button class="action-btn" id="settingsBtn">Settings</button>
+      </div>
+    </div>
+  </div>
+</body>
+<script src="popup.js"></script>
+</html>
